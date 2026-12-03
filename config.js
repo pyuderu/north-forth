@@ -4,5 +4,5 @@ export const CONFIG = {
   // 空のままなら、いま開いている公開URL(origin + path)を使います。
   // 登録したリダイレクトURLと完全一致している必要があります。違う場合のみ、登録した文字列をそのまま入れてください。
   REDIRECT_URI: '',
-  SCOPE: 'posts.read posts.write users.read reactions.write'
+  SCOPE: 'users.read'
 };
