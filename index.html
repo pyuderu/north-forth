@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.north.rip; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>north forth — Forth Observatory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-label="投稿の星空"></canvas>
+<header><h1>north forth</h1><p id="status" role="status"></p></header>
+<aside id="panel" hidden>
+  <p id="p-meta"></p><p id="p-text"></p><div id="p-acts"></div>
+  <p><a id="p-link" target="_blank" rel="noopener noreferrer">north.rip で開く</a></p>
+  <button id="p-close" type="button">閉じる</button>
+</aside>
+<aside id="compose" hidden>
+  <textarea id="c-text" rows="5" aria-label="投稿内容" placeholder="いま、思っていること"></textarea>
+  <div><button id="c-send" class="primary" type="button">投稿</button> <button id="c-close" type="button">閉じる</button> <small>Ctrl + Enter</small></div>
+</aside>
+<aside id="tl" hidden>
+  <div><button id="tl-close" type="button">閉じる</button></div>
+  <div id="tl-list"></div><button id="tl-more" type="button" hidden>さらに読み込む</button>
+</aside>
+<nav>
+  <button id="compose-open" class="primary" type="button" hidden>投稿する</button>
+  <button id="tl-open" type="button" hidden>タイムライン</button>
+  <button id="reset" type="button">中心へ戻る</button>
+  <button id="logout" class="quiet" type="button" hidden>ログアウト</button>
+  <button id="login" class="primary" type="button">north.rip にログイン</button>
+</nav>
+<script src="diag.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
